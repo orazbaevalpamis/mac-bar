@@ -1,0 +1,40 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("https://framerusercontent.com/images/JtbVgDv5otz1i7ijj3GDfbsKnc.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.cards {
+    width: 350px;
+    height: 85px;
+    background-color: rgba(133, 129, 129, 0.361);
+    display: flex;
+    gap: 40px;
+    padding-right: 200 px;
+    border-radius: 30px 30px 15px 15px ;
+    border-top: 1px solid white;
+    transform: translateX(-90px);
+}
+.card {
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 50px;
+    transform: translateX(-20px);
+
+}
